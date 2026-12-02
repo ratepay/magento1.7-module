@@ -5,7 +5,7 @@
 |------|----------
 |Author | Fatchip GmbH
 |Shop Version | `CE` `1.7.x` `1.8.x` `1.9.x` `EE` `1.12.x` `1.13.x` `1.14.x`
-|Version | `4.3.1`
+|Version | `4.3.5`
 |Link | https://www.ratepay.com
 |Mail | integration@ratepay.com
 |Full Documentation | [click here](https://docs.ratepay.com/docs/developer/shop_modules/magento/magento_1/ratepay_payment_plugin_for_magento_1/)|
@@ -24,6 +24,9 @@ git submodule update --remote
 ````
 
 ## Changelog
+
+### Version 4.3.5 - Released 2026-12-02
+* Update : update ratepay/php-library to version 2.0.2
 
 ### Version 4.3.4 - Released 2026-11-27
 * Update : customization of SEPA direct debit texts
